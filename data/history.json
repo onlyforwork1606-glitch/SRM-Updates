@@ -1,26 +1,5 @@
 [
   {
-    "fetched_at": "2026-10-30T21:29:40Z",
-    "registration": {
-      "data": {
-        "total": 1573,
-        "registered": 1522,
-        "not_registered": 51
-      },
-      "error": null
-    },
-    "test_status": {
-      "data": {
-        "count": {
-          "completed": 1510,
-          "inprogress": 1,
-          "not_started": 11
-        }
-      },
-      "error": null
-    }
-  },
-  {
     "fetched_at": "2026-10-31T00:58:48Z",
     "registration": {
       "data": {
@@ -4120,6 +4099,27 @@
   },
   {
     "fetched_at": "2026-12-29T20:16:10Z",
+    "registration": {
+      "data": {
+        "total": 1573,
+        "registered": 1522,
+        "not_registered": 51
+      },
+      "error": null
+    },
+    "test_status": {
+      "data": {
+        "count": {
+          "completed": 1510,
+          "inprogress": 1,
+          "not_started": 11
+        }
+      },
+      "error": null
+    }
+  },
+  {
+    "fetched_at": "2026-12-30T01:26:11Z",
     "registration": {
       "data": {
         "total": 1573,
